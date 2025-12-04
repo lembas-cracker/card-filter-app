@@ -14,10 +14,6 @@ let currentSearchTerm = "";
 const updateVisibleCards = () => {
   const allCards = [...document.querySelectorAll(".card")];
 
-  allCards.forEach((card) => {
-    card.style.display = "none";
-  });
-
   const filteredCards = allCards
     .filter(
       (card) => card.querySelector(".card__badge").getAttribute("data-tag") === currentTag || currentTag === "All"
@@ -26,8 +22,14 @@ const updateVisibleCards = () => {
       card.querySelector(".card__title").innerText.toLowerCase().includes(currentSearchTerm.toLowerCase())
     );
 
-  filteredCards.slice(0, CARDS_PER_PAGE * currentLoadedPages).forEach((card) => {
-    card.style.display = "block";
+  const listToShow = filteredCards.slice(0, CARDS_PER_PAGE * currentLoadedPages);
+
+  allCards.forEach((card) => {
+    if (listToShow.includes(card)) {
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
   });
 
   if (filteredCards.length > CARDS_PER_PAGE * currentLoadedPages) {
