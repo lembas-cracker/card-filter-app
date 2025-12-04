@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./cardList.css" />
+    <link rel="stylesheet" href="./card.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+    <title>Our online Courses</title>
+  </head>
+  <body>
+    <main>
+      <h6>ENJOY YOUR STUDYING!</h6>
+      <h1>Our online courses</h1>
+
+      <nav class="filter-nav">
+        <div class="filter-nav__buttons">
+          <button class="filter-nav__button filter-nav__button--active" data-tag="All">
+            All<span class="filter-nav__count"></span>
+          </button>
+          <button class="filter-nav__button" data-tag="Marketing">
+            Marketing<span class="filter-nav__count"></span>
+          </button>
+          <button class="filter-nav__button" data-tag="Management">
+            Management<span class="filter-nav__count"></span>
+          </button>
+          <button class="filter-nav__button" data-tag="HR & Recruiting">
+            HR & Recruiting<span class="filter-nav__count"></span>
+          </button>
+          <button class="filter-nav__button" data-tag="Design">Design<span class="filter-nav__count"></span></button>
+          <button class="filter-nav__button" data-tag="Development">
+            Development<span class="filter-nav__count"></span>
+          </button>
+        </div>
+
+        <div class="filter-nav__search">
+          <input type="text" id="filter-input" placeholder="Search course..." class="filter-nav__input" />
+        </div>
+      </nav>
+
+      <div class="card-list"></div>
+
+      <div class="load-more">
+        <img src="assets/load-more.svg" alt="Load more" class="load-more__icon" />
+        <button class="load-more__button">Load more</button>
+      </div>
+
+      <template id="card">
+        <img src="{imageUrl}" alt="Course Instructor" class="card__image" />
+
+        <div class="card__body">
+          <span class="card__badge" data-tag="{tag}" style="background-color: {tagColor}">{tag}</span>
+          <h2 class="card__title">{title}</h2>
+          <div class="card__meta">
+            <span class="card__price">{price}</span>
+            <span class="card__divider"></span>
+            <span class="card__author">by {author}</span>
+          </div>
+        </div>
+      </template>
+    </main>
+
+    <script src="cardList.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

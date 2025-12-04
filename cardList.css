@@ -1,0 +1,134 @@
+body {
+  font-family: "Lato", sans-serif;
+  margin: 0;
+  padding: 0 30px;
+}
+body button,
+body input {
+  font-family: "Lato", sans-serif;
+}
+body main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 1230px;
+  margin: auto;
+  text-align: center;
+}
+body main h6 {
+  line-height: 24px;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 44px 0 0 0;
+  letter-spacing: 1px;
+  color: rgb(30, 33, 44);
+}
+body main h1 {
+  font-size: 46px;
+  line-height: 60px;
+  font-weight: 900;
+  margin: 8px 0 0 0;
+  color: rgb(30, 33, 44);
+}
+body main .filter-nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 85px 0 60px 0;
+}
+body main .filter-nav__buttons {
+  display: flex;
+  white-space: nowrap;
+  min-width: 0;
+  gap: 12px;
+}
+body main .filter-nav__button {
+  display: inline-flex;
+  align-items: center;
+  padding: 13px 20px;
+  background: transparent;
+  color: rgb(154, 156, 165);
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+body main .filter-nav__button--active {
+  border: 1px solid rgb(255, 63, 58);
+  border-radius: 4px;
+  color: red;
+}
+body main .filter-nav__button .filter-nav__count {
+  margin-left: 4px;
+  font-size: 10px;
+  font-weight: 900;
+  align-self: center;
+  transform: translateY(-6px);
+}
+body main .filter-nav__search {
+  display: flex;
+  width: 315px;
+}
+body main .filter-nav .filter-nav__input {
+  flex: 1;
+  padding: 11px 14px 12px 16px;
+  font-size: 14px;
+  color: rgb(154, 156, 165);
+  border: 1px solid rgb(215, 218, 221);
+  border-radius: 4px;
+  background: url("assets/search.svg") no-repeat;
+  background-position: center right 14px;
+}
+body main .filter-nav .filter-nav__input::-moz-placeholder {
+  color: rgb(154, 156, 165);
+}
+body main .filter-nav .filter-nav__input::placeholder {
+  color: rgb(154, 156, 165);
+}
+body main .filter-nav .filter-nav__input:focus {
+  outline: none;
+  background-color: #fafafa;
+}
+body main .card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(390px, 1fr));
+  gap: 30px;
+  margin-bottom: 80px;
+}
+body main .load-more {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 86px;
+}
+body main .load-more__button {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  color: rgb(66, 69, 81);
+}
+body main .load-more____icon {
+  vertical-align: bottom;
+}
+@media (max-width: 1230px) {
+  body main .filter-nav {
+    flex-direction: column-reverse;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  body main .filter-nav__buttons {
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 5px;
+  }
+  body main .filter-nav__search {
+    width: 100%;
+  }
+}
+@media (max-width: 450px) {
+  body main .card-list {
+    grid-template-columns: 1fr;
+  }
+}/*# sourceMappingURL=cardList.css.map */
