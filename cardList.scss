@@ -8,6 +8,19 @@ body {
     font-family: "Lato", sans-serif;
   }
 
+  .container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+    background-image: url("assets/bg-half-moons.svg"), url("assets/bg-arrows.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: 56px 37%, right 56px bottom 698px; // x y
+    opacity: 25%;
+  }
+
   main {
     display: flex;
     flex-direction: column;
@@ -146,6 +159,12 @@ body {
       .card-list {
         grid-template-columns: 1fr;
       }
+    }
+  }
+
+  @media (max-height: 1100px) {
+    .container {
+      display: none;
     }
   }
 }
